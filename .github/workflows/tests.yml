@@ -25,6 +25,6 @@ jobs:
         run: |
           python -c 'import xml.etree.ElementTree as ET; root = ET.parse("junit.xml").getroot(); skipped = sum(int(node.attrib.get("skipped", "0")) for node in root.iter("testsuite")); print(f"Skipped tests: {skipped}"); raise SystemExit(1 if skipped else 0)'
       - name: Build source and wheel distributions
-        run: python -m build --no-isolation
+        run: python -m build
       - name: Validate distribution metadata
         run: python -m twine check dist/*
