@@ -4,7 +4,7 @@
 
 > **Important limitation:** general PDF-to-OVR conversion is not enabled. The PDF extractor writes a JSON interchange package; it does not automatically convert extracted PDF objects into ERDAS annotations. The annotation writer can create a small set of records from compatible annotation templates already present in an OVR file. Generated or edited OVR files have not been independently validated in ERDAS IMAGINE.
 
-Version: `0.6.0` pre-release candidate; not yet published to PyPI.
+Version: `0.6.0` alpha.
 
 ## Implemented capabilities and limitations
 
@@ -41,20 +41,20 @@ Image/Form XObject georeferencing, arbitrary legacy OGC projection-parameter con
 
 ## Installation
 
-pdf2ovr `0.6.0` is being prepared as a pre-release and has not been uploaded to PyPI. Install from a local checkout:
+Install from PyPI:
 
 ```bash
-python -m pip install .
+python -m pip install pdf2ovr
 ```
 
 Install optional capabilities as needed:
 
 ```bash
 # PDF extraction (PyMuPDF)
-python -m pip install ".[pdf]"
+python -m pip install "pdf2ovr[pdf]"
 
 # GeoPDF inspection, CRS handling and reprojection
-python -m pip install ".[geo]"
+python -m pip install "pdf2ovr[geo]"
 
 # All test dependencies
 python -m pip install -e ".[test]"
