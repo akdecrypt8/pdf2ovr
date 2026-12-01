@@ -25,7 +25,7 @@ def test_project_metadata_matches_identity_and_license_file():
     assert all("email" not in author for author in project["authors"])
     assert project["license"] == "MIT"
     assert project["license-files"] == ["LICENSE"]
-    assert "Copyright (c) 2026 [COPYRIGHT HOLDER TO BE CONFIRMED]" in license_text
+    assert "Copyright (c) 2026 AK Decrypt" in license_text
     assert license_text.startswith("MIT License\n")
 
 
