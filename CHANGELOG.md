@@ -25,9 +25,8 @@ imply that a corresponding PyPI release or Git tag exists.
 - The official Python import namespace is `pdf2ovr`. The previous
   `ovr_map_generator` namespace remains as a deprecated forwarding shim for
   supported APIs.
-- MIT license metadata and a root `LICENSE` file are included in this
-  pre-release preparation. The copyright-holder notice remains a placeholder
-  pending rights verification; see `docs/LICENSE_REVIEW.md`.
+- MIT license metadata and a root `LICENSE` file.
+  Copyright notice: AK Decrypt. 
 
 ### Breaking changes
 
