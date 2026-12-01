@@ -519,7 +519,7 @@ class PDFExtractor:
                     fill_color=color if render_mode in (0, 2) else None,
                     stroke_opacity=opacity if render_mode in (1, 2) else None,
                     fill_opacity=opacity if render_mode in (0, 2) else None,
-                    line_width=float(trace.get("linewidth", 0.0)),
+                    line_width=float(     trace.get("linewidth")     if trace.get("linewidth") is not None     else 0.0 ),
                     font_name=str(trace.get("font", "")),
                     font_size=font_size,
                     font_flags=font_flags,
