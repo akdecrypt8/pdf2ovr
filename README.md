@@ -237,7 +237,4 @@ Read the detailed limitations in [the HFA/EANT format notes](docs/EHFA_EANT_FORM
 
 ## License
 
-The selected license is MIT; see [`LICENSE`](LICENSE). The copyright-holder
-notice remains a placeholder pending confirmation that all included code may
-be licensed by the named holder. Complete that notice and verify contributor
-rights before any public distribution.
+The selected license is MIT; see [`LICENSE`](LICENSE).
