@@ -224,7 +224,7 @@ The existing CI workflow is configured for Windows and Ubuntu with Python 3.10â€
 
 ## Compatibility and known limitations
 
-- No end-to-end PDF-to-OVR conversion is currently enabled.
+- No end-to-end PDF-to-OVR conversion is currently enabled Coming soon).
 - No `.map` composition writer is provided.
 - OVR editing is limited to observed HFA/EANT schema profiles and requires a compatible input template.
 - New style libraries, symbol libraries, groups, polygons/holes and arbitrary annotation types are not synthesized.
