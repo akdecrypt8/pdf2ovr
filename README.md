@@ -6,7 +6,7 @@
 
 Version: `0.6.0` alpha.
 
-## Implemented capabilities and limitations
+## Implemented capabilities and limitations 
 
 ### HFA/EHFA and EANT inspection
 
