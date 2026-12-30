@@ -95,7 +95,7 @@ imply that a corresponding PyPI release or Git tag exists.
   `Element_2_Eant` annotation families, including selected text, ellipse,
   rectangle, polyline, group, style, symbol and Map_Info records.
 - Added an append-only HFA entry writer, conservative simple-annotation cloning,
-  preservation checks, and `inspect`/`clone` CLI commands.
+  preservation checks, and `inspect`/`clone` CLI commands. 
 - Kept generic PDF-to-OVR generation blocked because the previous writer's
   annotation payload assumptions were inconsistent with the observed EANT
   parent/child structures.
